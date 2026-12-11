@@ -73,4 +73,4 @@ Society. [Proceedings](/SweCog2024.pdf)
 * <span style="color: gray;">[Master's Thesis]</span> **Holmberg, L.** (2022). Nudging Towards Sustainable Investments: The Swedish Premium Pension System. [link](https://drive.google.com/file/d/1A_uM-lA4qeu8kYcbm2EgchGaUCeUVl41/view?usp=sharing)
 
 
-[Google Scholar](https://scholar.google.com/citations?user=QHS0iYQAAAAJ&hl)
+[Google Scholar](https://scholar.google.com/citations?user=QHS0iYQAAAAJ)
