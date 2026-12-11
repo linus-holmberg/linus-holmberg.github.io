@@ -37,7 +37,7 @@ menu:
       weight: 7
 
 params:
-  description: "Hi, I'm a <b>[Ph.D. student in Cognitive Science at Linköping University (LiU)](https://liu.se/medarbetare/linho07)</b>, and employed as a [Ph.D. researcher at Jönköping University (JU)](https://ju.se/en/personinfo?sign=HOLLIN).
+  description: "Hi, I'm a <b>[Ph.D. student in Cognitive Science at Linköping University (LiU)](https://liu.se/medarbetare/linho07)</b>, and employed as a [Ph.D. researcher at Jönköping University (JU)](https://ju.se/personinfo/linus-holmberg).
      <br><br>
     
      I study how people's understanding and expectations of AI systems relate to the explanations they get about those systems.
@@ -81,7 +81,7 @@ params:
     title: Linus Holmberg
     subtitle: "<span style='font-size:0.8em;letter-spacing:0.08em;text-transform:uppercase;color:var(--secondary)'>Cognitive Science · Human-AI interaction · Explainable AI</span>
      <br><br>
-     Hi, I'm a <b>[Ph.D. student in Cognitive Science at Linköping University (LiU)](https://liu.se/medarbetare/linho07)</b>, and employed as a [Ph.D. researcher at Jönköping University (JU)](https://ju.se/en/personinfo?sign=HOLLIN).
+     Hi, I'm a <b>[Ph.D. student in Cognitive Science at Linköping University (LiU)](https://liu.se/medarbetare/linho07)</b>, and employed as a [Ph.D. researcher at Jönköping University (JU)](https://ju.se/personinfo/linus-holmberg).
      <br><br>
     
      I study how people's understanding and expectations of AI systems relate to the explanations they get about those systems.
