@@ -29,9 +29,9 @@ menu:
     - name: Teaching
       url: /courses/
       weight: 5
-    - name: News
-      url: /news/
-      weight: 6
+    # - name: News
+    # url: /news/
+    # weight: 6
     - name: CV
       url: /cv.pdf
       weight: 7
@@ -111,8 +111,8 @@ params:
         url: /papers/
       - name: Teaching
         url: /courses/
-      - name: News
-        url: /news/
+      # - name: News
+      # url: /news/
       - name: CV
         url: /cv.pdf
 
